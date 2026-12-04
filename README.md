@@ -45,3 +45,13 @@ O sistema realiza o escaneamento automatizado das APIs da rede interna do IF Bai
 - ⚡ **Otimização Nativa API REST**: Refatoração do `scraper.py` para utilizar a decodificação JSON nativa (`response.json()`), eliminando bibliotecas desnecessárias de tratamento de bytes.
 - ✂️ **Redução de Boilerplate**: Simplificação das operações de concatenação e desduplicação do Pandas em expressões enxutas de uma linha.
 - 📚 **Atualização da Documentação**: Estruturação completa do arquivo `README.md` com changelog detalhado.
+
+
+## Atualização de 04/12/2026: sistema visual IF Baiano
+
+- Padrão Mínimo Gov.br: Barra Brasil, atalhos do eMAG, trilha institucional e rodapé com os serviços.
+- Cores oficiais da marca, Rawline e Open Sans, alto contraste e ajuste de fonte guardados no navegador.
+- Sem sobra horizontal no celular e sem texto abaixo do contraste mínimo na tela inicial.
+- Retirados a espera obrigatória de seis segundos no carregamento, os emojis e o aviso de defeso eleitoral, já vencido.
+- Títulos de notícias passam a ser tratados antes de entrar na página.
+- Cálculos e dados inalterados.
