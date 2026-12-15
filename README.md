@@ -55,3 +55,9 @@ O sistema realiza o escaneamento automatizado das APIs da rede interna do IF Bai
 - Retirados a espera obrigatória de seis segundos no carregamento, os emojis e o aviso de defeso eleitoral, já vencido.
 - Títulos de notícias passam a ser tratados antes de entrar na página.
 - Cálculos e dados inalterados.
+
+## Atualização de 15/12/2026: tela de descanso
+
+- Nomes das unidades legíveis na vertical, com acentos, em Open Sans e nas cores oficiais da marca.
+- Marca branca sobre fundo escuro, sem brilho pulsante; botões sem emojis, que somem com o mouse parado.
+- Com a redução de movimento ativada no sistema, a tela fica parada.
